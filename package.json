@@ -28,5 +28,12 @@
     "cursor"
   ],
   "homepage": "https://asodoctor.app/mcp",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Manbot0/asodoctor-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Manbot0/asodoctor-mcp/issues"
+  },
   "license": "MIT"
 }
