@@ -1,0 +1,32 @@
+{
+  "name": "@asodoctor/mcp-server",
+  "version": "0.1.0",
+  "description": "ASO Doctor MCP server: free App Store / Google Play ASO grade, live App Store search rank, iOS keyword-field optimizer, and store character-limit validator for AI coding agents.",
+  "type": "module",
+  "bin": {
+    "asodoctor-mcp": "index.mjs"
+  },
+  "files": [
+    "index.mjs",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.3"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "aso",
+    "app-store-optimization",
+    "app-store",
+    "google-play",
+    "keywords",
+    "claude",
+    "cursor"
+  ],
+  "homepage": "https://asodoctor.app/mcp",
+  "license": "MIT"
+}
