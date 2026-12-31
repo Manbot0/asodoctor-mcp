@@ -1,5 +1,5 @@
 {
-  "name": "@asodoctor/mcp-server",
+  "name": "asodoctor-mcp",
   "version": "0.1.0",
   "description": "ASO Doctor MCP server: free App Store / Google Play ASO grade, live App Store search rank, iOS keyword-field optimizer, and store character-limit validator for AI coding agents.",
   "type": "module",

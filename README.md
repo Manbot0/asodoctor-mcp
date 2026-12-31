@@ -1,4 +1,4 @@
-# @asodoctor/mcp-server
+# asodoctor-mcp
 
 Free [ASO Doctor](https://asodoctor.app) tools for AI coding agents — grade an App
 Store or Google Play listing, check live App Store search rank, optimize the iOS
@@ -26,7 +26,7 @@ performance.
 ### Claude Code
 
 ```bash
-claude mcp add asodoctor -- npx -y @asodoctor/mcp-server
+claude mcp add asodoctor -- npx -y asodoctor-mcp
 ```
 
 ### Cursor — `.cursor/mcp.json`
@@ -36,7 +36,7 @@ claude mcp add asodoctor -- npx -y @asodoctor/mcp-server
   "mcpServers": {
     "asodoctor": {
       "command": "npx",
-      "args": ["-y", "@asodoctor/mcp-server"]
+      "args": ["-y", "asodoctor-mcp"]
     }
   }
 }
@@ -49,7 +49,7 @@ claude mcp add asodoctor -- npx -y @asodoctor/mcp-server
   "mcpServers": {
     "asodoctor": {
       "command": "npx",
-      "args": ["-y", "@asodoctor/mcp-server"]
+      "args": ["-y", "asodoctor-mcp"]
     }
   }
 }
